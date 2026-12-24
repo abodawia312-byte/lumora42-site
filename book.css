@@ -47,7 +47,7 @@ h2{font-size:clamp(1.6rem,3vw,2.1rem);color:var(--blue);margin:0 0 12px}
 .faq h3{font-size:1.2rem;margin:18px 0 4px;color:var(--ink)}.faq p{margin:0 0 8px;max-width:66ch}
 .more{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px}
 .more a{display:block;text-decoration:none;color:var(--ink);font-weight:700;font-size:.95rem}
-.more img{border-radius:8px;box-shadow:var(--shadow);margin-bottom:8px;aspect-ratio:313/500;object-fit:cover;width:100%}
+.more img{border-radius:8px;box-shadow:var(--shadow);margin-bottom:8px;aspect-ratio:313/500;object-fit:contain;background:#fbf7f2;width:100%}
 .note{font-size:.92rem;color:var(--muted)}
 footer{background:#14233a;color:#c9d3e0;padding:36px 0;font-size:.93rem;margin-top:30px}
 footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}

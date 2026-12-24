@@ -1,8 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://lumora42.shop/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://lumora42.shop/pickle-and-the-night-noises/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://lumora42.shop/img/covers/pickle3-600.jpg</image:loc></image:image></url>
-  <url><loc>https://lumora42.shop/the-chair-and-the-dumbbells/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://lumora42.shop/img/covers/chair-600.jpg</image:loc></image:image></url>
+  <url><loc>https://lumora42.shop/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://lumora42.shop/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://lumora42.shop/axolotl-24-days-of-christmas/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://m.media-amazon.com/images/I/61sjMvhRsFL._SL500_.jpg</image:loc></image:image></url>
+  <url><loc>https://lumora42.shop/axolotl-adventures-coloring-book/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://m.media-amazon.com/images/I/617pfpu7SfL._SL500_.jpg</image:loc></image:image></url>
+  <url><loc>https://lumora42.shop/capybara-calm-coloring-book/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://m.media-amazon.com/images/I/61AK9MmKM9L._SL500_.jpg</image:loc></image:image></url>
   <url><loc>https://lumora42.shop/fr/le-grand-week-end-de-pickle/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://lumora42.shop/img/covers/pickle1-fr-600.jpg</image:loc></image:image></url>
+  <url><loc>https://lumora42.shop/little-axolotl-christmas-activity-book/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://m.media-amazon.com/images/I/71QhcxbrIlL._SL500_.jpg</image:loc></image:image></url>
+  <url><loc>https://lumora42.shop/little-axolotl-mazes-for-kids/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://m.media-amazon.com/images/I/61S3iCimHDL._SL500_.jpg</image:loc></image:image></url>
+  <url><loc>https://lumora42.shop/little-axolotl-sudoku-for-kids/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://m.media-amazon.com/images/I/61NdeKoC+CL._SL500_.jpg</image:loc></image:image></url>
+  <url><loc>https://lumora42.shop/little-axolotl-trace-and-draw/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://m.media-amazon.com/images/I/71SujAlJsxL._SL500_.jpg</image:loc></image:image></url>
+  <url><loc>https://lumora42.shop/little-axolotl-word-search-for-kids/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://m.media-amazon.com/images/I/61qT0bHa8KL._SL500_.jpg</image:loc></image:image></url>
+  <url><loc>https://lumora42.shop/little-hands-123/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://m.media-amazon.com/images/I/61VnoU4b+hL._SL500_.jpg</image:loc></image:image></url>
+  <url><loc>https://lumora42.shop/little-hands-abc/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://m.media-amazon.com/images/I/61xC5uuUs7L._SL500_.jpg</image:loc></image:image></url>
+  <url><loc>https://lumora42.shop/little-hands-under-the-sea/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://m.media-amazon.com/images/I/61dLpNOgQyL._SL500_.jpg</image:loc></image:image></url>
+  <url><loc>https://lumora42.shop/my-first-words-coloring-book/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://m.media-amazon.com/images/I/71SeuHdU7BL._SL500_.jpg</image:loc></image:image></url>
+  <url><loc>https://lumora42.shop/pickle-and-the-birthday-disaster/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://m.media-amazon.com/images/I/71Dr+KeQAoL._SL500_.jpg</image:loc></image:image></url>
+  <url><loc>https://lumora42.shop/pickle-and-the-night-noises/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://lumora42.shop/img/covers/pickle3-600.jpg</image:loc></image:image></url>
+  <url><loc>https://lumora42.shop/pickles-big-weekend/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://m.media-amazon.com/images/I/81B0a3DetzL._SL500_.jpg</image:loc></image:image></url>
+  <url><loc>https://lumora42.shop/the-chair-and-the-dumbbells/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://lumora42.shop/img/covers/chair-600.jpg</image:loc></image:image></url>
   <url><loc>https://lumora42.shop/privacy.html</loc><lastmod>2026-11-26</lastmod></url>
 </urlset>
