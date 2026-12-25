@@ -55,3 +55,20 @@ footer a{color:#fff;display:inline-flex;align-items:center;min-height:44px;margi
 footer :focus-visible{outline-color:var(--sun)}
 @media (max-width:760px){.hero{grid-template-columns:1fr;gap:20px}.hero .cover{max-width:220px;margin:0 auto}.btn{width:100%}.band{padding:22px 16px;border-radius:24px}.nav nav a{padding:0 9px}.logo{font-size:1.15rem}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.btn-look{border:2px solid var(--pink-d);color:var(--pink-dd);background:#fff;cursor:pointer;font:inherit;font-weight:800}
+.look-tab{position:relative;display:block}
+.look-badge{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);background:rgba(20,35,58,.86);color:#fff;font-weight:800;font-size:.9rem;padding:7px 14px;border-radius:999px;white-space:nowrap;pointer-events:none}
+dialog.look{width:min(560px,96vw);max-height:96vh;padding:0;border:0;border-radius:20px;background:#fffaf5;box-shadow:0 30px 80px rgba(0,0,0,.4)}
+dialog.look::backdrop{background:rgba(20,35,58,.72)}
+.look-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px 8px 18px}
+.look-bar h2{font-size:1.15rem;margin:0}
+.look-close{min-width:44px;min-height:44px;border:0;border-radius:999px;background:var(--pink-t);color:var(--pink-dd);font-size:1.5rem;font-weight:800;cursor:pointer}
+.look-strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0;padding:0;list-style:none}
+.look-strip::-webkit-scrollbar{display:none}
+.look-strip li{flex:0 0 100%;scroll-snap-align:center;padding:0 14px;display:flex;justify-content:center}
+.look-strip img{max-height:calc(96vh - 150px);width:auto;max-width:100%;aspect-ratio:600/927;background:#fff;border:1px solid var(--line);border-radius:6px;box-shadow:var(--shadow)}
+.look-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px 14px}
+.look-nav button{min-width:96px;min-height:46px;border:2px solid var(--blue);border-radius:999px;background:#fff;color:var(--blue);font:inherit;font-weight:800;cursor:pointer}
+.look-nav button:disabled{opacity:.35;cursor:default}
+.look-count{font-weight:700;color:var(--muted)}
+.look-end{font-size:.9rem;color:var(--muted);text-align:center;margin:0 14px 12px}
